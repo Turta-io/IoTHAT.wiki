@@ -1,0 +1,1 @@
+Bu kılavuz, IoT HAT'inizle başlangıç yapabilmeniz için yönergeleri içerecektir.
